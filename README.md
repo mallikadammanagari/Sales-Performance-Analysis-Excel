@@ -7,19 +7,19 @@ Tools Used:
 Microsoft Excel
 
 Key Features:
-Total Revenue and Total Profit Analysis
-Region-wise Revenue Analysis
-Product-wise Revenue Analysis
-Category-wise Revenue Analysis
-Salesperson-wise Revenue Analysis
-Order Count Analysis
-Interactive Sales Dashboard
+Total Revenue and Total Profit Analysis,
+Region-wise Revenue Analysis,
+Product-wise Revenue Analysis,
+Category-wise Revenue Analysis,
+Salesperson-wise Revenue Analysis,
+Order Count Analysis,
+Interactive Sales Dashboard.
 
 Skills & Concepts:
-Data Cleaning
-Data Analysis
-Excel Formulas
-Pivot Tables
-Charts and Visualization
-Conditional Formatting
-Dashboard Creation
+Data Cleaning,
+Data Analysis,
+Excel Formulas,
+Pivot Tables,
+Charts and Visualization,
+Conditional Formatting,
+Dashboard Creation.

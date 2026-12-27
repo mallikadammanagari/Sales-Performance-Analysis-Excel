@@ -1,5 +1,6 @@
 # Sales-Performance-Analysis-Excel
 Sales Performance Analysis Dashboard using Microsoft Excel, featuring revenue, profit, orders, product and regional analysis.
+
 PROJECT OVERVIEW:
 This project analyzes sales data using Microsoft Excel to understand business performance, revenue, and profitability.
 

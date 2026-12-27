@@ -20,7 +20,6 @@ Skills & Concepts:
 Data Cleaning,
 Data Analysis,
 Excel Formulas,
-Pivot Tables,
 Charts and Visualization,
 Conditional Formatting,
 Dashboard Creation.
